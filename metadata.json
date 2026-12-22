@@ -1,0 +1,14 @@
+{
+  "name": "Quick Settings Notifications + Brightness",
+  "description": "Moves notifications from the calendar into Quick Settings, grouped by app, with quick toggles and banners on the top right corner, following the GNOME Design \"Quick Toggles\" mockup (based on Quick Settings Notifications by mateusseiboth). Also adds a DDC/CI monitor brightness slider below the volume slider in Quick Settings, which can be turned on or off in the extension preferences.",
+  "gettext-domain": "quick-settings-notifications",
+  "settings-schema": "org.gnome.shell.extensions.quick-settings-notifications-brightness",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/sadybe/quick-settings-notifications-brightness",
+  "uuid": "quick-settings-notifications-brightness@sadybe.github.io",
+  "version": 1,
+  "version-name": "1.0.0"
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="quick-settings-notifications">
+  <schema id="org.gnome.shell.extensions.quick-settings-notifications-brightness" path="/org/gnome/shell/extensions/quick-settings-notifications-brightness/">
+    <key name="banner-position" type="s">
+      <choices>
+        <choice value="top-left"/>
+        <choice value="top-center"/>
+        <choice value="top-right"/>
+      </choices>
+      <default>'top-right'</default>
+      <summary>Where incoming notification banners appear</summary>
+    </key>
+    <key name="round-toggles" type="b">
+      <default>true</default>
+      <summary>Show quick toggles as round buttons in four columns</summary>
+    </key>
+    <key name="separate-notification-panel" type="b">
+      <default>false</default>
+      <summary>Show notifications in a separate panel below Quick Settings</summary>
+    </key>
+    <key name="top-bar-style" type="s">
+      <choices>
+        <choice value="default"/>
+        <choice value="transparent"/>
+        <choice value="transparent-zones"/>
+      </choices>
+      <default>'default'</default>
+      <summary>Top bar background: default, transparent, or transparent with a background around each zone</summary>
+    </key>
+    <key name="ddc-brightness-slider" type="b">
+      <default>true</default>
+      <summary>Show the DDC/CI brightness slider below the volume slider in Quick Settings</summary>
+      <description>Adds a monitor brightness slider in Quick Settings that controls external displays through DDC/CI using ddcutil. When disabled, the slider is removed from Quick Settings.</description>
+    </key>
+    <key name="ddc-link-displays" type="b">
+      <default>true</default>
+      <summary>Link DDC/CI displays</summary>
+      <description>When enabled, moving the brightness slider changes the brightness of all detected DDC/CI displays together.</description>
+    </key>
+  </schema>
+</schemalist>

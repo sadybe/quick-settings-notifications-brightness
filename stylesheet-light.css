@@ -1,0 +1,112 @@
+.qsn-round-grid {
+  width: 25em;
+  spacing-rows: 10px;
+  spacing-columns: 4px;
+}
+
+.qsn-round-toggle {
+  padding: 0;
+  background-color: transparent;
+}
+
+.qsn-round-box {
+  spacing: 4px;
+}
+
+.qsn-round-icon {
+  icon-size: 16px;
+  padding: 13px;
+  border-radius: 999px;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.qsn-round-toggle:hover .qsn-round-icon {
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.qsn-round-toggle:active .qsn-round-icon {
+  background-color: rgba(0, 0, 0, 0.16);
+}
+
+.qsn-round-toggle:focus .qsn-round-icon {
+  box-shadow: inset 0 0 0 2px -st-accent-color;
+}
+
+.qsn-round-toggle:checked .qsn-round-icon {
+  color: -st-accent-fg-color;
+  background-color: -st-accent-color;
+}
+
+.qsn-round-toggle:checked:hover .qsn-round-icon {
+  background-color: st-lighten(-st-accent-color, 6%);
+}
+
+.qsn-round-toggle:insensitive .qsn-round-icon {
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.qsn-round-title {
+  font-size: 0.8em;
+  font-weight: normal;
+}
+
+.qsn-round-label {
+  padding: 1px 4px;
+  border-radius: 8px;
+}
+
+.qsn-round-label:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+.qsn-round-label:focus {
+  box-shadow: inset 0 0 0 2px -st-accent-color;
+}
+
+.qsn-round-label-box {
+  spacing: 2px;
+}
+
+.qsn-round-arrow {
+  icon-size: 10px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.qsn-avatar-button {
+  padding: 0;
+  border-radius: 999px;
+}
+
+.qsn-avatar {
+  icon-size: 32px;
+  border-radius: 999px;
+  background-size: cover;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.qsn-avatar-button:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+.qsn-avatar-button:focus {
+  box-shadow: inset 0 0 0 2px -st-accent-color;
+}
+
+.qsn-notifications {
+  width: 25em;
+  max-height: 30em;
+}
+
+.qsn-pill-grid .quick-toggle, .qsn-pill-grid .quick-toggle-has-menu {
+  min-height: 2.5em;
+}
+
+.qsn-transparent-top-bar#panel {
+  background-color: transparent;
+}
+
+.qsn-top-bar-zone {
+  margin: 2px 3px;
+  border-radius: 999px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
