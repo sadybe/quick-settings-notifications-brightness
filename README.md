@@ -39,7 +39,7 @@ The other preferences (banner position, round quick toggles, separate notificati
 
 ### From extensions.gnome.org
 
-The extension is published on [extensions.gnome.org](https://extensions.gnome.org/). Once it has passed review, it can be installed with one click from its page.
+The extension is submitted to [extensions.gnome.org](https://extensions.gnome.org/extension/12481/quick-settings-notifications-brightness/). Once it has passed review, it can be installed with one click from its page.
 
 ### Manual installation
 
